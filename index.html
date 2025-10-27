@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FIORIN Contabilidade - Excelência e confiança em serviços contábeis">
+  <meta name="keywords" content="contabilidade, planejamento tributário, gestão financeira, consultoria">
+  <title>FIORIN CONTABILIDADE</title>
+  <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+ <style>
+/* AJUSTE APENAS DO ÍCONE GRANDE - DESCE O ÍCONE MAS MANTÉM O TEXTO */
+#home .home-icon {
+  position: relative !important;
+  top: 3rem !important; /* Desce apenas o ícone */
+  margin-bottom: 3rem !important; /* Compensa o espaço extra */
+}
+
+#home .home-icon i {
+  font-size: 4rem !important;
+  color: var(--color-primary-medium) !important;
+  animation: bounce 2s infinite !important;
+}
+
+/* HOME FEATURES - CSS INLINE COM FUNDO TRANSPARENTE E BORDA */
+#home .home-features {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 3rem !important;
+  margin: 3rem 0 !important;
+  flex-wrap: wrap !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+#home .home-features .feature {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  padding: 1.5rem !important;
+  background: transparent !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  border: 2px solid #5D4037 !important;
+  min-width: 120px !important;
+  text-align: center !important;
+  position: relative !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(10px) !important;
+  transition: all 0.3s ease !important;
+}
+
+#home .home-features .feature i {
+  font-size: 2.5rem !important;
+  color:  #5D4037 !important;
+  transition: all 0.3s ease !important;
+  animation: float 3s ease-in-out infinite !important;
+}
+
+#home .home-features .feature:nth-child(1) i {
+  animation-delay: 0s !important;
+}
+
+#home .home-features .feature:nth-child(2) i {
+  animation-delay: 0.5s !important;
+}
+
+#home .home-features .feature:nth-child(3) i {
+  animation-delay: 1s !important;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) !important;
+  }
+  50% {
+    transform: translateY(-8px) !important;
+  }
+}
+
+#home .home-features .feature:hover {
+  transform: translateY(-5px) !important;
+  border-color: #a1887f !important;
+  background: #5D4037 !important;
+}
+
+#home .home-features .feature:hover i {
+  animation: floatHover 1s ease-in-out infinite !important;
+  color: #a1887f !important;
+}
+
+@keyframes floatHover {
+  0%, 100% {
+    transform: translateY(0) scale(1.1) !important;
+  }
+  50% {
+    transform: translateY(-12px) scale(1.1) !important;
+  }
+}
+
+#home .home-features .feature span {
+  color: #d7ccc8 !important;
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+}
+
+@media (max-width: 768px) {
+  #home .home-icon {
+    top: 1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  #home .home-icon i {
+    font-size: 3rem !important;
+  }
+  
+  #home .home-features {
+    gap: 1.5rem !important;
+    margin: 2rem 0 !important;
+  }
+  
+  #home .home-features .feature {
+    padding: 1rem !important;
+    min-width: 100px !important;
+    border-width: 1px !important;
+  }
+  
+  #home .home-features .feature i {
+    font-size: 2rem !important;
+  }
+}
+</style>
+
+</head>
+<body>
+
+  <!-- ======= HEADER =======-->
+  <header>
+    <div class="container">
+      <h1 class="logo">FIORIN<span> Contabilidade</span></h1>
+      <nav id="navbar">
+        <ul>
+          <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="#sobre"><i class="fas fa-building"></i> Sobre</a></li>
+          <li><a href="#servicos"><i class="fas fa-cogs"></i> Serviços</a></li>
+          <li><a href="#equipe"><i class="fas fa-users"></i> Equipe</a></li>
+          <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= CONTEÚDO PRINCIPAL =======-->
+  <main>
+    
+    <!-- ======= HOME =======-->
+    <section id="home" class="section home-section fade-in">
+      <div class="background-overlay"></div>
+      <div class="content">
+        <div class="home-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h2>Bem-vindo à FIORIN Contabilidade</h2>
+        <p>Excelência e confiança em serviços contábeis. Oferecemos soluções completas para sua empresa crescer com segurança e tranquilidade.</p>
+        <div class="home-features">
+          <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <span>Segurança</span>
+          </div>
+          <div class="feature">
+            <i class="fas fa-rocket"></i>
+            <span>Inovação</span>
+          </div>
+          <div class="feature">
+            <i class="fas fa-handshake"></i>
+            <span>Confiança</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn pulse"><i class="fas fa-paper-plane"></i> Fale Conosco</a>
+      </div>
+    </section>
+
+    <!-- ======= SOBRE =======-->
+    <section id="sobre" class="section fade-in">
+      <div class="background-overlay"></div>
+      <div class="container">
+        <div class="section-header">
+          <i class="fas fa-building icon-large"></i>
+          <h2>Sobre Nós</h2>
+        </div>
+        <div class="sobre-content">
+          <div class="sobre-text">
+            <p>Há mais de 17 anos no mercado, a <strong>FIORIN Contabilidade</strong> se destaca pela excelência e compromisso com os clientes.</p>
+            <div class="sobre-stats">
+              <div class="stat">
+                <i class="fas fa-calendar-alt"></i>
+                <span class="number" data-count="17">0</span>
+                <span>Anos de Experiência</span>
+              </div>
+              <div class="stat">
+                <i class="fas fa-users"></i>
+                <span class="number" data-count="200">0</span>
+                <span>Clientes Ativos</span>
+              </div>
+             <!--<div class="stat">
+                <i class="fas fa-trophy"></i>
+                <span class="number" data-count="25">0</span>
+                <span>Prêmios Recebidos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </section>
+
+    <!-- ======= SERVIÇOS =======-->
+    <section id="servicos" class="section fade-in">
+      <div class="background-overlay"></div>
+      <div class="container">
+        <div class="section-header">
+          <i class="fas fa-cogs icon-large"></i>
+          <h2>Nossos Serviços</h2>
+        </div>
+        <div class="cards">
+          <div class="card slide-up">
+            <div class="card-icon">
+              <i class="fas fa-calculator"></i>
+            </div>
+            <h3>Contabilidade Geral</h3>
+            <p>Gestão completa da contabilidade da sua empresa com relatórios detalhados e acompanhamento personalizado.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Escrituração fiscal</li>
+              <li><i class="fas fa-check"></i> Balanços mensais</li>
+              <li><i class="fas fa-check"></i> DRE e DFC</li>
+            </ul>
+          </div>
+          <div class="card slide-up">
+            <div class="card-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>RH / DP</h3>
+            <p>Gestão completa de Recursos Humanos e Departamento Pessoal para sua empresa.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Admissão e desligamento</li>
+              <li><i class="fas fa-check"></i> Folha de pagamentos</li>
+              <li><i class="fas fa-check"></i> Gestão de benefícios</li>
+              <li><i class="fas fa-check"></i> Obrigações legais e conformidade</li>
+              <li><i class="fas fa-check"></i> Arquivo de documentos</li>
+            </ul>
+          </div>
+          <div class="card slide-up">
+            <div class="card-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Planejamento Tributário</h3>
+            <p>Redução legal da carga tributária através do melhor enquadramento fiscal para seu negócio.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Análise tributária</li>
+              <li><i class="fas fa-check"></i> Otimização fiscal</li>
+              <li><i class="fas fa-check"></i> Compliance fiscal</li>
+            </ul>
+          </div>
+          <div class="card slide-up">
+            <div class="card-icon">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <h3>Gestão Financeira</h3>
+            <p>Controle completo do fluxo de caixa e indicadores financeiros para tomada de decisão estratégica.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Fluxo de caixa</li>
+              <li><i class="fas fa-check"></i> Análise de custos</li>
+              <li><i class="fas fa-check"></i> Orçamento empresarial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= EQUIPE =======-->
+    <section id="equipe" class="section fade-in">
+      <div class="background-overlay"></div>
+      <div class="container">
+        <div class="section-header">
+          <i class="fas fa-users icon-large"></i>
+          <h2>Nossa Equipe</h2>
+        </div>
+        <div class="cards equipe">
+          <div class="card slide-up">
+            <div class="foto">
+              <img src="imagens/masc.png" alt="Leandro Duarte Xavier - Contador Chefe" onerror="handleImageError(this, 'L')">
+            </div>
+            <h3>Sergio Fiorin</h3>
+            <p class="cargo">Contador</p>
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="card slide-up">
+            <div class="foto">
+              <img src="imagens/leandro.png" alt="Maria Oliveira - Especialista Fiscal" onerror="handleImageError(this, 'M')">
+            </div>
+            <h3>Leandro Duarte Xavier</h3>
+            <p class="cargo">Contador</p>
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="card slide-up">
+            <div class="foto">
+              <img src="imagens/fem.png" alt="Carlos Pereira - Consultor Financeiro" onerror="handleImageError(this, 'C')">
+            </div>
+            <h3> Sara Regina</h3>
+            <p class="cargo">RH / DP</p>
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CONTATO =======-->
+    <section id="contato" class="section fade-in">
+      <div class="background-overlay"></div>
+      <div class="container">
+        <div class="section-header">
+          <i class="fas fa-envelope icon-large"></i>
+          <h2>Contato</h2>
+        </div>
+        <div class="contato-content">
+          <div class="contato-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Endereço</h4>
+                <p>Avenida Presidente Kennedy<br>Vila Mirim - SP</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Telefone</h4>
+                <p>(13) 3472-2557</p>
+                <p>(13) 3472-2007</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>sergio.fiorin@uol.com.br</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Horário</h4>
+                <p>Seg - Sex: 8h às 18h</p>
+              </div>
+            </div>
+          </div>
+          <form class="contato-form">
+            <div class="form-group">
+              <label for="nome"><i class="fas fa-user"></i> Seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+              <label for="email"><i class="fas fa-envelope"></i> Seu e-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="mensagem"><i class="fas fa-comment"></i> Sua mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Como podemos ajudar você?" required></textarea>
+            </div>
+            <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- ======= BOTÃO VOLTAR AO TOPO =======-->
+  <button id="btn-top" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ======= FOOTER =======-->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h3>FIORIN <span>Contabilidade</span></h3>
+          <p>Excelência em serviços contábeis desde 2008</p>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; <strong>2025 FIORIN Contabilidade</strong> | criado por <strong>Rog Du</strong>. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Função auxiliar para tratamento de erro de imagens
+    function handleImageError(img, initial) {
+      img.style.display = 'none';
+      const fotoDiv = img.parentElement;
+      const fallbackInitial = initial || img.alt.charAt(0) || 'U';
+      
+      fotoDiv.innerHTML = `<span style="color: white; font-size: 2rem; font-weight: bold; display: flex; align-items: center; justify-content: center; height: 100%;">${fallbackInitial}</span>`;
+      fotoDiv.style.background = 'linear-gradient(135deg, #A1887F, #8D6E63)';
+    }
+  </script>
+</body>
+</html>
